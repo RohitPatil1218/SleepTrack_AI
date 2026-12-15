@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (Macro),Recall (Macro),F1-Score (Macro),F1-Score (Weighted),ROC-AUC (Macro)
+XGBoost (HistGradientBoosting),0.9333,0.9028,0.9342,0.9168,0.9348,0.9844
+Random Forest,0.9333,0.8967,0.9077,0.9007,0.9338,0.9911
+LightGBM (GradientBoosting),0.92,0.8854,0.912,0.8962,0.9222,0.9764
+ANN/MLP,0.92,0.8778,0.8973,0.8864,0.9213,0.9916
